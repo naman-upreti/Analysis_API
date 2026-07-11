@@ -23,4 +23,3 @@ A backend analytics API built with FastAPI to collect, store, and analyze web tr
 - TimescaleDB
 - Docker
 ```
-# Project based on a FastAPI Analytics API tutorial.
